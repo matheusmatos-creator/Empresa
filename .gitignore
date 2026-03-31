@@ -1,0 +1,8 @@
+.env
+credentials.json
+token_gmail.json
+token_sheets.json
+.last_row.json
+__pycache__/
+*.pyc
+venv/
